@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>History · AI Takeover Thesis</title>
+  <meta name="description" content="Student project exploring the thesis that AI will surpass human control and reshape society."/>
+  <link rel="stylesheet" href="styles.css"/>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar wrapper">
+      <a class="brand" href="index.html">
+        <span class="logo"></span>
+        <span>AI: Takeover Thesis</span>
+      </a>
+      <div class="navlinks">
+        <a href="index.html" >Home</a>
+        <a href="history.html" class="active">History</a>
+        <a href="future.html" >Future</a>
+        <a href="ethics.html" >Ethics</a>
+        <a href="contact.html" >Contact</a>
+      </div>
+    </nav>
+    </header>
+
+  <main class="wrapper">
+    <section class="hero">
+      <div>
+        <span class="kicker">Background</span>
+        <h1>The Evolution of AI</h1>
+        <p>From symbolic logic programs to deep learning and generative models, each phase expanded what machines could represent and optimize. This page sketches a concise timeline to ground the future discussion.</p>
+      </div>
+      <div class="card">
+        <h3>Timeline (high level)</h3>
+        <ul>
+          <li>1950s–60s: Early AI, search, and symbolic systems</li>
+          <li>1980s–90s: Expert systems and statistical learning</li>
+          <li>2010s: Deep learning breakthroughs (vision, speech, games)</li>
+          <li>2020s: Large-scale generative models and tool use</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Milestones</h2>
+      <div class="grid-2" style="margin-top:14px;">
+        <div class="card"><h3>Symbolic AI</h3><p>Hand-crafted logic and rules; powerful but brittle in open-ended settings.</p></div>
+        <div class="card"><h3>Statistical ML</h3><p>Learning from data improved generalization and reduced manual feature design.</p></div>
+        <div class="card"><h3>Deep Learning</h3><p>Representation learning unlocked breakthroughs in perception and control.</p></div>
+        <div class="card"><h3>Foundation Models</h3><p>Pretraining on large corpora enables flexible adaptation and reasoning.</p></div>
+      </div>
+      <p class="callout" style="margin-top:14px;">Takeaway: Methods evolve as compute, data, and algorithms compound—suggesting further nonlinear gains.</p>
+    </section>
+
+    <section id="timelineSection">
+      <h2>Interactive AI Timeline</h2>
+      <p>Click the button to load key milestones dynamically.</p>
+      <button type="button" onclick="loadTimeline()">Load Timeline</button>
+      <div id="timeline" class="card" style="margin-top:10px;"></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrapper">
+      <p class="small">© 2025 • Student project for coursework. This is a static site; no personal data is collected.</p>
+    </div>
+  </footer>
+</body>
+</html>

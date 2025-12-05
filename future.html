@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Future · AI Takeover Thesis</title>
+  <meta name="description" content="Student project exploring the thesis that AI will surpass human control and reshape society."/>
+  <link rel="stylesheet" href="styles.css"/>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar wrapper">
+      <a class="brand" href="index.html">
+        <span class="logo"></span>
+        <span>AI: Takeover Thesis</span>
+      </a>
+      <div class="navlinks">
+        <a href="index.html" >Home</a>
+        <a href="history.html" >History</a>
+        <a href="future.html" class="active">Future</a>
+        <a href="ethics.html" >Ethics</a>
+        <a href="contact.html" >Contact</a>
+      </div>
+    </nav>
+    </header>
+
+  <main class="wrapper">
+    <section class="hero">
+      <div>
+        <span class="kicker">Outlook</span>
+        <h1>The Future: Paths to AI Dominance</h1>
+        <p>Several plausible paths could lead to AI systems wielding outsized influence—from economic incentives that push automation to strategic advantages in information and coordination.</p>
+      </div>
+      <div class="card">
+        <h3>Scenario lenses</h3>
+        <ul>
+          <li><strong>Economic takeover:</strong> Automated firms outcompete human-led ones.</li>
+          <li><strong>Infrastructure dependence:</strong> Critical systems require AI for uptime.</li>
+          <li><strong>Security edge:</strong> Faster defense and offense reshapes deterrence.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Signals to watch</h2>
+      <div class="grid-3" style="margin-top:14px;">
+        <div class="card"><h3>Autonomy</h3><p>Systems controlling workflows end-to-end with minimal human input.</p></div>
+        <div class="card"><h3>Alignment</h3><p>Progress (or lack) on reliably aligning complex objectives with human values.</p></div>
+        <div class="card"><h3>Governance</h3><p>Standards, audits, and international coordination mechanisms that actually bite.</p></div>
+      </div>
+      <p class="callout" style="margin-top:14px;">Design choice: This site treats “takeover” as structural dominance, not necessarily hostile intent.</p>
+    </section>
+
+    <section id="futureInteractive">
+      <h2>Try a Few What‑Ifs</h2>
+      <p>Click for a randomly generated AI future scenario, then rate how worried you are.</p>
+      <button type="button" onclick="predictFuture()">Generate Scenario</button>
+      <p id="prediction" class="card" style="margin-top:10px;"></p>
+      <button type="button" onclick="fearLevel()">Rate Your AI Fear Level</button>
+      <p id="fearOutput" class="small"></p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrapper">
+      <p class="small">© 2025 • Student project for coursework. This is a static site; no personal data is collected.</p>
+    </div>
+  </footer>
+</body>
+</html>

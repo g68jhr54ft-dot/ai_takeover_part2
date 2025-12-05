@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Contact · AI Takeover Thesis</title>
+  <meta name="description" content="Student project exploring the thesis that AI will surpass human control and reshape society."/>
+  <link rel="stylesheet" href="styles.css"/>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar wrapper">
+      <a class="brand" href="index.html">
+        <span class="logo"></span>
+        <span>AI: Takeover Thesis</span>
+      </a>
+      <div class="navlinks">
+        <a href="index.html" >Home</a>
+        <a href="history.html" >History</a>
+        <a href="future.html" >Future</a>
+        <a href="ethics.html" >Ethics</a>
+        <a href="contact.html" class="active">Contact</a>
+      </div>
+    </nav>
+    </header>
+
+  <main class="wrapper">
+    <section class="hero">
+      <div>
+        <span class="kicker">Discuss</span>
+        <h1>Share Your Thoughts</h1>
+        <p>What do you think about AI’s future? Use the form to send a note. In a future dynamic version of this project, submissions could be stored and displayed.</p>
+      </div>
+      <div class="card">
+        <form onsubmit="return validateForm();">
+          <label for="name">Name</label>
+          <input id="name" name="name" placeholder="Your name"/>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com"/>
+          <label for="msg">Message</label>
+          <textarea id="msg" name="msg" placeholder="Your thoughts about AI..."></textarea>
+          <button type="submit">Send</button>
+          <p id="formResponse" class="small">Demo only — no data is transmitted.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="wrapper">
+      <h2>JavaScript Function Reference</h2>
+      <p class="small">This table lists each custom function used to make the site dynamic.</p>
+      <table class="function-table">
+        <tr><th>Page</th><th>What the Function Does</th><th>Function Name</th></tr>
+        <tr><td>Home</td><td>Shows a time-based greeting</td><td>greetUser()</td></tr>
+        <tr><td>Home</td><td>Displays a random AI fact</td><td>showRandomFact()</td></tr>
+        <tr><td>History</td><td>Loads the AI timeline dynamically</td><td>loadTimeline()</td></tr>
+        <tr><td>Future</td><td>Generates a random future scenario</td><td>predictFuture()</td></tr>
+        <tr><td>Future</td><td>Records the user’s fear level</td><td>fearLevel()</td></tr>
+        <tr><td>Ethics</td><td>Highlights risk framing on hover</td><td>highlightRisk()</td></tr>
+        <tr><td>Ethics</td><td>Returns the box to its default text</td><td>removeHighlight()</td></tr>
+        <tr><td>Ethics</td><td>Scrolls smoothly back to the top</td><td>scrollTopPage()</td></tr>
+        <tr><td>Contact</td><td>Validates the contact form inputs</td><td>validateForm()</td></tr>
+        <tr><td>All pages</td><td>Updates the year in the footer</td><td>updateYear()</td></tr>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrapper">
+      <p class="small">© 2025 • Student project for coursework. This is a static site; no personal data is collected.</p>
+    </div>
+  </footer>
+</body>
+</html>

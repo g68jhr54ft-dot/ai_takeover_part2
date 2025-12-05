@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Ethics · AI Takeover Thesis</title>
+  <meta name="description" content="Student project exploring the thesis that AI will surpass human control and reshape society."/>
+  <link rel="stylesheet" href="styles.css"/>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar wrapper">
+      <a class="brand" href="index.html">
+        <span class="logo"></span>
+        <span>AI: Takeover Thesis</span>
+      </a>
+      <div class="navlinks">
+        <a href="index.html" >Home</a>
+        <a href="history.html" >History</a>
+        <a href="future.html" >Future</a>
+        <a href="ethics.html" class="active">Ethics</a>
+        <a href="contact.html" >Contact</a>
+      </div>
+    </nav>
+    </header>
+
+  <main class="wrapper">
+    <section class="hero">
+      <div>
+        <span class="kicker">Responsibility</span>
+        <h1>Ethics & Human Control</h1>
+        <p>Powerful systems require proportional guardrails. This page outlines risks and practical steps for safer deployment.</p>
+      </div>
+      <div class="card">
+        <h3>Core concerns</h3>
+        <ul>
+          <li>Bias and fairness across sensitive attributes</li>
+          <li>Privacy, surveillance, and consent</li>
+          <li>Systemic risk, misuse, and accident prevention</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Mitigations</h2>
+      <div class="grid-2" style="margin-top:14px;">
+        <div class="card"><h3>Technical</h3><p>Red-teaming, evaluations, interpretability, and fail-safes.</p></div>
+        <div class="card"><h3>Process</h3><p>Data governance, human oversight, and staged deployment.</p></div>
+        <div class="card"><h3>Policy</h3><p>Standards, audits, transparency, and accountability.</p></div>
+        <div class="card"><h3>Education</h3><p>Literacy for end users, developers, and decision-makers.</p></div>
+      </div>
+      <p class="small" style="margin-top:10px;">Note: This is a student project summarizing common themes; it does not cite live policy changes.</p>
+    </section>
+
+    <section id="ethicsInteractive" class="wrapper">
+      <h2>Hover Experiment</h2>
+      <div id="ethicsBox" class="card" onmouseover="highlightRisk()" onmouseout="removeHighlight()">
+        Move your mouse over this box to see a different framing of AI risk.
+      </div>
+      <button type="button" id="scrollBtn" onclick="scrollTopPage()" style="margin-top:12px;">Back to Top</button>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrapper">
+      <p class="small">© 2025 • Student project for coursework. This is a static site; no personal data is collected.</p>
+    </div>
+  </footer>
+</body>
+</html>
